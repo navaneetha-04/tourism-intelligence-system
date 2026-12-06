@@ -1,0 +1,44 @@
+{
+  "BK-2026-1001": {
+    "booking_id": "BK-2026-1001",
+    "tourist_id": "T01",
+    "hotel_id": "H01",
+    "package_id": "P01",
+    "check_in": "2026-12-10",
+    "check_out": "2026-12-13",
+    "guests": 2,
+    "rooms_booked": 2,
+    "status": "CONFIRMED",
+    "total_amount": 33514.0,
+    "rating_given": 4.5,
+    "review_text": "Clean rooms and great view, breakfast was delicious but wifi was slow."
+  },
+  "BK-2026-1002": {
+    "booking_id": "BK-2026-1002",
+    "tourist_id": "T02",
+    "hotel_id": "H01",
+    "package_id": "P01",
+    "check_in": "2026-12-11",
+    "check_out": "2026-12-14",
+    "guests": 4,
+    "rooms_booked": 1,
+    "status": "WAITLISTED",
+    "total_amount": 25954.0,
+    "rating_given": null,
+    "review_text": ""
+  },
+  "BK-2026-1003": {
+    "booking_id": "BK-2026-1003",
+    "tourist_id": "T03",
+    "hotel_id": "H02",
+    "package_id": "P02",
+    "check_in": "2026-12-15",
+    "check_out": "2026-12-18",
+    "guests": 2,
+    "rooms_booked": 1,
+    "status": "CONFIRMED",
+    "total_amount": 26906.0,
+    "rating_given": 4.9,
+    "review_text": "Luxury spa, clean pool, quiet nature stay and amazing local food."
+  }
+}

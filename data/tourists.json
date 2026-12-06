@@ -1,0 +1,23 @@
+{
+  "T01": {
+    "tourist_id": "T01",
+    "name": "Ananya Sharma",
+    "email": "ananya@example.com",
+    "phone": "+91-9876543210",
+    "loyalty_tier": "Gold"
+  },
+  "T02": {
+    "tourist_id": "T02",
+    "name": "Karthik R",
+    "email": "karthik.r@example.com",
+    "phone": "9123456789",
+    "loyalty_tier": "Silver"
+  },
+  "T03": {
+    "tourist_id": "T03",
+    "name": "Meera Nair",
+    "email": "meera@example.com",
+    "phone": "9988776655",
+    "loyalty_tier": "Platinum"
+  }
+}
